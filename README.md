@@ -134,24 +134,19 @@ A curated list of the best open-source accounting software integrations, unified
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global accounting software market is valued at approximately **$20.8B–$21.6B (2025)** and projected to reach **$22.5B–$24.9B in 2026** (8%–9% CAGR). The sector exhibits **medium market concentration**: it is **concentrated (oligopolistic)** at the enterprise and mid-market levels—dominated by Intuit, Oracle, SAP, Sage, and Xero—while remaining **highly fragmented** at the SMB and micro-business tiers due to localized tax, e-invoicing, and compliance requirements.
 
-* [Gusto Accounting Integrations](https://gusto.com) - Automated payroll-to-ledger sync connecting Gusto payroll, taxes, and benefits directly with QuickBooks Online, Xero, FreshBooks, Sage Intacct, and NetSuite.
-
-* [QuickBooks Online](https://intuit.com) - Cloud small-business accounting platform featuring a massive ecosystem of over 750 native integrations across payroll, e-commerce, CRM, and banking.
-
-* [Xero](https://xero.com) - Cloud accounting software renowned for its open REST API, real-time bank feeds, and marketplace of over 1,000 connected business applications.
-
-* [FreshBooks](https://freshbooks.com) - Cloud invoicing and accounting software offering native integrations with Gusto, Stripe, Shopify, PayPal, and Zapier.
-
-* [Sage Intacct](https://sage.com) - Cloud financial management and ERP platform built for multi-entity organizations with open APIs and pre-built Salesforce, ADP, and bill-pay connectors.
-
-* [Oracle NetSuite](https://netsuite.com) - Enterprise cloud ERP offering SuiteTalk APIs, SuiteApps, and native integrations across global banking, payroll, tax, and CRM platforms.
-
-* [Wave Accounting](https://waveapps.com) - Cloud accounting software for freelancers and small businesses featuring automated bank connections, Wave Payroll sync, and Zapier/Make integrations.
-
-* [Zoho Books](https://zoho.com) - Cloud accounting platform tightly integrated across the Zoho ecosystem (CRM, Payroll, Expense, Inventory) as well as Stripe, Shopify, and Slack.
-
-* [Puzzle](https://puzzle.io) - Modern AI-powered startup accounting software featuring real-time API integrations with Stripe, Mercury, Brex, Ramp, Gusto, and Rippling.
-
-* [Rillet](https://rillet.com) - Modern cloud general ledger and accounting platform built for high-growth SaaS businesses with native Stripe, Salesforce, Rippling, and bank integrations.
+| Platform | Description | Starting Tier Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Oracle NetSuite](https://netsuite.com) | Enterprise cloud ERP offering SuiteTalk APIs, SuiteApps, and native integrations across global banking, payroll, tax, and CRM platforms. | ~$999/mo base + ~$99–$150/user/mo | 14-day guided sandbox/demo via partner (no self-serve free tier) | $57.4B FY25 revenue (Oracle Corp.) |
+| [QuickBooks Online](https://intuit.com) | Cloud small-business accounting platform featuring a massive ecosystem of over 750 native integrations across payroll, e-commerce, CRM, and banking. | $38/mo (Simple Start, 1 user + accountant) | 30-day full-feature free trial (or QuickBooks Free with strict usage caps) | $18.83B FY25 revenue (Intuit) |
+| [Wave Accounting](https://waveapps.com) | Cloud accounting software for freelancers and small businesses featuring automated bank connections, Wave Payroll sync, and Zapier/Make integrations. | $19/mo (Pro) | Forever-free Starter plan (unlimited invoicing/expenses; manual/CSV bank entry only, no auto bank feeds) | $3.8B FY25 parent revenue (H&R Block) |
+| [Sage Intacct](https://sage.com) | Cloud financial management and ERP platform built for multi-entity organizations with open APIs and pre-built Salesforce, ADP, and bill-pay connectors. | ~$10,920/yr (~$910/mo) base core financials | 30-day guided evaluation/demo via consultation (no self-serve free tier) | £2.51B (~$3.2B) FY25 revenue (Sage Group) |
+| [Zoho Books](https://zoho.com) | Cloud accounting platform tightly integrated across the Zoho ecosystem (CRM, Payroll, Expense, Inventory) as well as Stripe, Shopify, and Slack. | ~$15–$20/mo (Standard; ₹749/mo in India) | Forever-free plan (1 user + 1 accountant, capped at 1,000 invoices/yr & <₹25L turnover in IN) | ~$1.45B (₹12,313 Cr) FY25 revenue (Zoho Corp.) |
+| [Xero](https://xero.com) | Cloud accounting software renowned for its open REST API, real-time bank feeds, and marketplace of over 1,000 connected business applications. | $15–$29/mo (Early/Starter; 20 invoices, 5 bills) | 30-day full-feature free trial (no credit card required) | NZ$2.10B (~$1.25B) FY25 revenue |
+| [Gusto Accounting Integrations](https://gusto.com) | Automated payroll-to-ledger sync connecting Gusto payroll, taxes, and benefits directly with QuickBooks Online, Xero, FreshBooks, Sage Intacct, and NetSuite. | $49/mo + $6/person/mo (Simple); $35/mo + $6/contractor | Free account setup & dashboard exploration; pay only when running first payroll | $1B+ TTM revenue ($9.3B valuation) |
+| [FreshBooks](https://freshbooks.com) | Cloud invoicing and accounting software offering native integrations with Gusto, Stripe, Shopify, PayPal, and Zapier. | $23/mo (Lite, up to 5 billable clients) | 30-day free trial (no credit card required) | ~$55M–$80M est. revenue ($1B valuation) |
+| [Rillet](https://rillet.com) | Modern cloud general ledger and accounting platform built for high-growth SaaS businesses with native Stripe, Salesforce, Rippling, and bank integrations. | ~$28,000/yr median est. (custom entity/volume-based) | Guided demo & scoping consultation only (no self-serve free trial) | $1B valuation ($200M+ total funding) |
+| [Puzzle](https://puzzle.io) | Modern AI-powered startup accounting software featuring real-time API integrations with Stripe, Mercury, Brex, Ramp, Gusto, and Rippling. | ~$24–$30/mo (Starter, 1 seat, 25 AI credits) | Free entry for brand-new/low-volume companies (<$20K tx volume; 1 seat, limited AI credits) | $1M+ ARR ($50M total funding) |
